@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://eggs-abraham-drainage-bonds.trycloudflare.com/vnc.html
+URL       : https://its-allows-eds-store.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-11-30 16:35:20
+Created   : 2026-12-01 09:18:09
 =======================================================
