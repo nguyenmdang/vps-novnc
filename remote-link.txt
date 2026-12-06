@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://campbell-space-handed-career.trycloudflare.com/vnc.html
+URL       : https://pst-draft-telephony-kenny.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-12-05 14:01:34
+Created   : 2026-12-06 05:49:50
 =======================================================
